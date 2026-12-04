@@ -434,7 +434,7 @@
 "imdb_id": "tt39026173",
 "year": "2026"
 },
-"scores_checked": "2026-12-01",
+"scores_checked": "2026-12-05",
 "trailer": "https://www.youtube.com/watch?v=Dm5dsOdXFfg"
 },
 "野獸之心": {
@@ -2609,7 +2609,7 @@
 "imdb_id": "tt38864557",
 "year": "2026"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "被消失的家園": {
 "tries": 1,
@@ -2624,7 +2624,7 @@
 "imdb_id": "tt29344894",
 "year": "2025"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "屍蹤拼圖": {
 "tries": 1,
@@ -2638,7 +2638,7 @@
 "imdb_id": "tt32358390",
 "year": "2026"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "綻放的巴黎之星": {
 "tries": 1,
@@ -2807,7 +2807,7 @@
 "imdb_id": "tt29634374",
 "year": "2026"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "悲傷熱帶": {
 "tries": 1,
@@ -2821,7 +2821,7 @@
 "imdb_id": "tt33317763",
 "year": "2025"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "噬血蜈蚣": {
 "tries": 1,
@@ -2836,7 +2836,7 @@
 "imdb_id": "tt38223449",
 "year": "2025"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "暗流": {
 "tries": 1,
@@ -2852,7 +2852,7 @@
 "imdb_id": "tt33085567",
 "year": "2026"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "你和我的房間這種感覺": {
 "tries": 3,
@@ -3024,7 +3024,7 @@
 "imdb": "7.8",
 "imdb_votes": "8,696"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "庫洛魔法使劇場版被封印的卡片cardcaptorsakurathe": {
 "tries": 1,
@@ -3080,7 +3080,7 @@
 "imdb": "8.6",
 "imdb_votes": "988,028"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "袒裎相見口碑場": {
 "tries": 1,
@@ -3098,7 +3098,7 @@
 "imdb": "7.9",
 "imdb_votes": "165"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "劇場版排球少年垃圾場的決戰": {
 "tries": 1,
@@ -3116,7 +3116,7 @@
 "imdb": "7.8",
 "imdb_votes": "8,696"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "大搜查線": {
 "tries": 1,
@@ -3132,7 +3132,7 @@
 "imdb_id": "tt40826527",
 "year": "2026"
 },
-"scores_checked": "2026-12-01"
+"scores_checked": "2026-12-05"
 },
 "被消失的第58人馬京達瑙大屠殺": {
 "tries": 3,
@@ -3265,15 +3265,24 @@
 "scores_checked": "2026-12-04"
 },
 "海上花": {
-"tries": 1,
+"tries": 2,
 "v": 3
 },
 "千禧曼波": {
-"tries": 1,
+"tries": 2,
 "v": 3
 },
 "蘇州河": {
-"tries": 1,
+"tries": 2,
 "v": 3
+},
+"哥吉拉00黑白版": {
+"tries": 1,
+"v": 3,
+"cast": "《哥吉拉-0.0》神木隆之介,濱邊美波",
+"genre": "戰爭",
+"release": "2026-12-11",
+"scores": {},
+"scores_checked": "2026-12-05"
 }
 }
