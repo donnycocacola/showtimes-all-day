@@ -3184,7 +3184,7 @@
 "genre": "劇情",
 "release": "2026-12-05",
 "scores": {},
-"scores_checked": "2026-12-02"
+"scores_checked": "2026-12-09"
 },
 "聽鯨魚在唱歌": {
 "tries": 1,
@@ -3473,6 +3473,23 @@
 "imdb_votes": "52,320",
 "rt": "96%"
 },
+"scores_checked": "2026-12-09"
+},
+"南國再見南國": {
+"tries": 1,
+"v": 3,
+"cast": "林強,伊能靜, 高捷",
+"genre": "劇情",
+"release": "2026-12-11",
+"scores": {},
+"scores_checked": "2026-12-09"
+},
+"燕尾蝶4k全新修復": {
+"tries": 1,
+"v": 3,
+"genre": "劇情",
+"release": "2026-12-11",
+"scores": {},
 "scores_checked": "2026-12-09"
 }
 }
