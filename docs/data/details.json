@@ -437,7 +437,7 @@
 "imdb_id": "tt39026173",
 "year": "2026"
 },
-"scores_checked": "2026-12-09",
+"scores_checked": "2026-12-13",
 "trailer": "https://www.youtube.com/watch?v=Dm5dsOdXFfg"
 },
 "野獸之心": {
@@ -2631,7 +2631,7 @@
 "imdb_id": "tt38864557",
 "year": "2026"
 },
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "被消失的家園": {
 "tries": 1,
@@ -2835,7 +2835,7 @@
 "year": "2026",
 "rt": "29%"
 },
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "悲傷熱帶": {
 "tries": 1,
@@ -2849,7 +2849,7 @@
 "imdb_id": "tt33317763",
 "year": "2025"
 },
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "噬血蜈蚣": {
 "tries": 1,
@@ -2864,7 +2864,7 @@
 "imdb_id": "tt38223449",
 "year": "2025"
 },
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "暗流": {
 "tries": 1,
@@ -2881,7 +2881,7 @@
 "year": "2026",
 "rt": "94%"
 },
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "你和我的房間這種感覺": {
 "tries": 3,
@@ -3062,7 +3062,7 @@
 "imdb_votes": "8,696",
 "rt": "76%"
 },
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "庫洛魔法使劇場版被封印的卡片cardcaptorsakurathe": {
 "tries": 1,
@@ -3120,7 +3120,7 @@
 "imdb_votes": "988,028",
 "rt": "96%"
 },
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "袒裎相見口碑場": {
 "tries": 1,
@@ -3327,7 +3327,7 @@
 "genre": "戰爭",
 "release": "2026-12-11",
 "scores": {},
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "屍變終夜": {
 "tries": 1,
@@ -3434,7 +3434,7 @@
 "synopsis": "在電商公司任職的森村抄子（行平愛佳 飾），是離婚過兩次的單親媽媽，一邊工作一邊撫養女兒。抄子與婦產科醫師北田一樹（青柳翔 飾）回到床伴的關係，不斷進行濃烈的幽會。獲得在離島診療機會的一樹，在重新審視自己時，也開始描繪自己和抄子的未來。抄子對於一樹的想法覺得很感激，兩人決定朝著幸福跨出一大步。然而此時，抄子那個已變成跟蹤狂的前夫．浩（松本利夫 飾）出現在她的面前，打算破壞抄子與一樹的感情……",
 "release": "2026-12-18",
 "scores": {},
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "情慾下的自尊終戀": {
 "tries": 1,
@@ -3444,7 +3444,7 @@
 "synopsis": "發生那件令人震驚的事件後，抄子（行平愛佳 飾）與一樹（青柳翔 飾）分手，和各式各樣的男子發生一夜情。其中，同事長谷川朔太郎（竹財輝之助 飾）漸漸地被抄子吸引。在離島生活的一樹，認識了像浮萍一樣四處漂泊的作家風吹（山谷花純 飾），開始思考了愛與自己的生活方式。抄子與一樹斷了聯繫，各自度過自己的生活，然而因為某個契機，讓兩人有了命中注定般的再會……",
 "release": "2026-12-24",
 "scores": {},
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "辛亥隧道": {
 "tries": 1,
@@ -3455,7 +3455,7 @@
 "director": "簡學彬",
 "cast": "徐若瑄",
 "scores": {},
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "不可思議庭園與兩人祕密": {
 "tries": 1,
@@ -3469,7 +3469,7 @@
 "imdb_id": "tt41494821",
 "year": "2026"
 },
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "威利狼全面開告": {
 "tries": 1,
@@ -3487,7 +3487,7 @@
 "imdb_votes": "52,320",
 "rt": "96%"
 },
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "南國再見南國": {
 "tries": 3,
@@ -3495,8 +3495,14 @@
 "cast": "高捷",
 "genre": "劇情",
 "release": "2026-12-11",
-"scores": {},
-"scores_checked": "2026-12-09",
+"scores": {
+"imdb_id": "tt0117151",
+"year": "1996",
+"imdb": "7.2",
+"imdb_votes": "1,988",
+"rt": "100%"
+},
+"scores_checked": "2026-12-13",
 "trailer": "https://www.youtube.com/watch?v=3DdTLlE-Ry8",
 "imdb_id": "tt0117151",
 "en": "Goodbye, South, Goodbye",
@@ -3509,7 +3515,7 @@
 "genre": "劇情",
 "release": "2026-12-11",
 "scores": {},
-"scores_checked": "2026-12-09"
+"scores_checked": "2026-12-13"
 },
 "復仇者聯盟末日崛起": {
 "tries": 3,
