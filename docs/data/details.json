@@ -1993,7 +1993,7 @@
 "imdb": "6.7",
 "imdb_votes": "2,009"
 },
-"scores_checked": "2026-11-22"
+"scores_checked": "2026-12-31"
 },
 "我們巴黎管弦樂團": {
 "tries": 1,
@@ -2022,7 +2022,7 @@
 "imdb_id": "tt31068334",
 "year": "2026"
 },
-"scores_checked": "2026-12-20"
+"scores_checked": "2026-12-31"
 },
 "iuconcertthewinning": {
 "tries": 3,
@@ -2798,7 +2798,7 @@
 "imdb_votes": "76",
 "rt": "97%"
 },
-"scores_checked": "2026-12-27"
+"scores_checked": "2026-12-31"
 },
 "微笑之後曾雅妮": {
 "tries": 1,
@@ -4181,7 +4181,7 @@
 "imdb_votes": "585,084",
 "rt": "65%"
 },
-"scores_checked": "2026-12-24"
+"scores_checked": "2026-12-31"
 },
 "憤怒鳥玩電影3全家總動員": {
 "tries": 3,
@@ -4333,7 +4333,7 @@
 "scores_checked": "2026-12-31"
 },
 "蜘蛛人重生日全新加長版": {
-"tries": 2,
+"tries": 3,
 "v": 3,
 "genre": "劇情",
 "release": "2027-01-06",
@@ -4345,5 +4345,13 @@
 "rt": "90%"
 },
 "scores_checked": "2026-12-31"
+},
+"聽媽媽的話": {
+"tries": 1,
+"v": 3
+},
+"身分不明的女人": {
+"tries": 1,
+"v": 3
 }
 }
